@@ -27,4 +27,16 @@
 
 ## User-DB
 
+| DB-Field | Value     | Desc     |
+|----------|-----------|----------|
+| username | GitHub-Account: Username
+| name     | GitHub-Account: Name
+| email    | GitHub-Account: email
+| password | $randomCrap
+| gitHubLogin_gitHubUserId | GitHub-Account: ID
+| gitHubLogin_token | $token | ???
+
+
+
+
 
